@@ -75,3 +75,19 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 Run the test suite with:
 ```bash
 rails test
+```
+
+For local Setup:
+```bash
+git clone https://github.com/your-username/roi-du-pain.git
+cd roi-du-pain
+bundle install
+rails db:create db:migrate db:seed
+rails server
+```
+Access the app at:
+```
+http://localhost:3000
+```
+
+
