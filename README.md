@@ -1,7 +1,7 @@
-# 🥖 Roi du Pain  
+# Roi du Pain  
 ### Full-Stack Bakery E-Commerce Application (Ruby on Rails)
 
-## 🔍 Project Summary
+## Project Summary
 
 **Roi du Pain** is a full-stack e-commerce web application designed and built to simulate a real-world bakery ordering platform. The system enables customers to browse products, manage carts, and place orders, while providing staff and administrators with secure tools for inventory, pricing, and order management.
 
@@ -9,7 +9,7 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 
 ---
 
-## 🎯 Key Highlights
+## Key Highlights
 
 - End-to-end **full-stack development** (frontend + backend)
 - Realistic **business logic** for ordering, pricing, and availability
@@ -20,7 +20,7 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 
 ---
 
-## 🚀 Core Features
+## Core Features
 
 ### Customer Experience
 - Browse bakery items and categories
@@ -43,7 +43,7 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 
 ---
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 - **Framework:** Ruby on Rails  
 - **Languages:** Ruby, HTML, CSS  
@@ -55,7 +55,7 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 
 ---
 
-## 🧠 Engineering & Design Decisions
+## Engineering & Design Decisions
 
 - Followed **MVC architecture** to ensure maintainability and scalability  
 - Encapsulated business logic within models to prevent controller bloat  
@@ -65,7 +65,7 @@ The application was developed end-to-end using **Ruby on Rails**, covering **bac
 
 ---
 
-## 🧪 Testing & Quality Assurance
+## Testing & Quality Assurance
 
 - Comprehensive unit and controller tests
 - Validation of edge cases and authorization rules
